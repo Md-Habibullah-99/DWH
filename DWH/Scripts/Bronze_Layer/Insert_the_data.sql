@@ -30,7 +30,7 @@ BEGIN
 		PRINT '=============================================='
 		
 		PRINT '------------------------------'
-		PRINT 'Loading crm table'
+		PRINT 'Loading crm tables'
 		PRINT '------------------------------'
 		
 		SET @start_time = GETDATE();
